@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints
+
+# TensorFlow / Keras model files
+*.h5
+*.pb
+*.ckpt
+checkpoint/
+saved_model/
+
+# Logs
+*.log
+logs/
+events.out.tfevents.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Dataset (too large for GitHub, should not upload)
+datasets/
