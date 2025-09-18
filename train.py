@@ -39,7 +39,7 @@ val_generator = val_datagen.flow_from_directory(
 
 # Load MobileNetV2 as base model
 base_model = MobileNetV2(weights="imagenet", include_top=False, input_shape=(150, 150, 3))
-base_model.trainable = False  # freeze base layers
+base_model.trainable = False
 
 # Build model
 model = models.Sequential([
@@ -60,11 +60,11 @@ model.compile(
 # Train
 history = model.fit(
     train_generator,
-    epochs=50,  # More epochs
+    epochs=50,  
     validation_data=val_generator
 )
 
 # Save model
 os.makedirs("models", exist_ok=True)
 model.save("models/dog_cat_model.h5")
-print("✅ Upgraded model saved to models/dog_cat_model.h5")
+print("Upgraded model saved")
